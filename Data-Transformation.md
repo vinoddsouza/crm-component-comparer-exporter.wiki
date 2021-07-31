@@ -7,27 +7,27 @@
 | ActivityTypeMask | Integer | Original |
 | AutoCreateAccessTeams | Boolean | Original |
 | AutoRouteToOwnerQueue | Boolean | Original |
-| CanBeInCustomEntityAssociation | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanBeInManyToMany | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanBePrimaryEntityInRelationship | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanBeRelatedEntityInRelationship | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanChangeHierarchicalRelationship | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanChangeTrackingBeEnabled | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanCreateAttributes | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanCreateCharts | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanCreateForms | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanCreateViews | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanEnableSyncToExternalSearchIndex | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| CanModifyAdditionalSettings | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| CanBeInCustomEntityAssociation | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanBeInManyToMany | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanBePrimaryEntityInRelationship | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanBeRelatedEntityInRelationship | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanChangeHierarchicalRelationship | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanChangeTrackingBeEnabled | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanCreateAttributes | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanCreateCharts | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanCreateForms | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanCreateViews | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanEnableSyncToExternalSearchIndex | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| CanModifyAdditionalSettings | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | CanTriggerWorkflow | Boolean | Original |
 | ChangeTrackingEnabled | Boolean | Original |
 | CollectionSchemaName | String | Original |
 | DataProviderId | Guid | Original |
 | DataSourceId | Guid | Original |
 | DaysSinceRecordLastModified | Integer | Original |
-| Description | Label | [Label Transformation](#label) |
-| DisplayCollectionName | Label | [Label Transformation](#label) |
-| DisplayName | Label | [Label Transformation](#label) |
+| Description | Label | [Label](#label) |
+| DisplayCollectionName | Label | [Label](#label) |
+| DisplayName | Label | [Label](#label) |
 | EnforceStateTransitions | Boolean | Original |
 | EntityColor | String | Original |
 | EntityHelpUrl | String | Original |
@@ -46,17 +46,17 @@
 | IsAIRUpdated | Boolean | Original |
 | IsActivity | Boolean | Original |
 | IsActivityParty | Boolean | Original |
-| IsAuditEnabled | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsAuditEnabled | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | IsAvailableOffline | Boolean | Original |
 | IsBPFEntity | Boolean | Original |
 | IsBusinessProcessEnabled | Boolean | Original |
 | IsChildEntity | Boolean | Original |
-| IsConnectionsEnabled | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsConnectionsEnabled | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | IsCustomEntity | Boolean | Original |
-| IsCustomizable | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsCustomizable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | IsDocumentManagementEnabled | Boolean | Original |
 | IsDocumentRecommendationsEnabled | Boolean | Original |
-| IsDuplicateDetectionEnabled | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsDuplicateDetectionEnabled | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | IsEnabledForCharts | Boolean | Original |
 | IsEnabledForExternalChannels | Boolean | Original |
 | IsEnabledForTrace | Boolean | Original |
@@ -66,24 +66,24 @@
 | IsKnowledgeManagementEnabled | Boolean | Original |
 | IsLogicalEntity | Boolean | Original |
 | IsMSTeamsIntegrationEnabled | Boolean | Original |
-| IsMailMergeEnabled | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsMailMergeEnabled | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | IsManaged | Boolean | Excluded |
-| IsMappable | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| IsOfflineInMobileClient | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsMappable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsOfflineInMobileClient | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | IsOneNoteIntegrationEnabled | Boolean | Original |
 | IsOptimisticConcurrencyEnabled | Boolean | Original |
 | IsPrivate | Boolean | Original |
 | IsQuickCreateEnabled | Boolean | Original |
-| IsReadOnlyInMobileClient | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsReadOnlyInMobileClient | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | IsReadingPaneEnabled | Boolean | Original |
-| IsRenameable | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsRenameable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | IsSLAEnabled | Boolean | Original |
 | IsSolutionAware | Boolean | Original |
 | IsStateModelAware | Boolean | Original |
 | IsValidForAdvancedFind | Boolean | Original |
 | IsValidForQueue | BooleanManagedProperty | Original |
-| IsVisibleInMobile | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
-| IsVisibleInMobileClient | BooleanManagedProperty | [BooleanManagedProperty Transformation](#booleanmanagedproperty) |
+| IsVisibleInMobile | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsVisibleInMobileClient | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | LogicalCollectionName | String | Original |
 | LogicalName | String | Original |
 | MobileOfflineFilters | String | Original |
