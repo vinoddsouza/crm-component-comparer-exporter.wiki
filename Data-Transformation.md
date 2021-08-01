@@ -99,6 +99,40 @@
 | SyncToExternalSearchIndex | Boolean | Original |
 | UsesBusinessDataLabelTable | Boolean | Original |
 
+## OptionSet
+
+| Property | Data Type | Transformation Mode |
+| - | - | - |
+| Description | Label | [Label](#label) |
+| DisplayName | Label | [Label](#label) |
+| ExternalTypeName | String | Original |
+| IntroducedVersion | String | Original |
+| IsCustomOptionSet | Boolean | Original |
+| IsGlobal | Boolean | Original |
+| IsManaged | Boolean | Original |
+| IsCustomizable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| Name | String | Original |
+| OptionSetType | Enum | Original |
+| IntroducedVersionSpecified | Boolean | Excluded |
+| IsManagedSpecified | Boolean | Excluded |
+| Options | Option Collection | [Option](#option) |
+| ParentOptionSetName | String | Original |
+
+## Option
+
+| Property | Data Type | Transformation Mode |
+| - | - | - |
+| Color | String | Original |
+| Description | Label | [Label](#label) |
+| ExternalValue | String | Original |
+| HasChanged | Boolean | Original |
+| IsManaged | Boolean | Original |
+| Label | Label | [Label](#label) |
+| MetadataId | Guid | Original |
+| ParentValues | Integer Array | Original |
+| Value | Integer | Original |
+
+
 # Data Types
 
 ## BooleanManagedProperty
