@@ -191,6 +191,69 @@
 | SchemaName | String | Original |
 | SecurityTypes | Enum | Original |
 
+## Attribute
+
+| Property | Data Type | Output |
+| - | - | - |
+| AttributeOf | String | Original |
+| AttributeType | Enum | Original |
+| AttributeTypeName | AttributeTypeDisplayName | Original |
+| AutoNumberFormat | String | Empty string transform to `null` otherwise Original value |
+| CanBeSecuredForCreate | Boolean | Original |
+| CanBeSecuredForRead | Boolean | Original |
+| CanBeSecuredForUpdate | Boolean | Original |
+| CanModifyAdditionalSettings | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| ColumnNumber | Integer | Excluded |
+| CreatedOn | DateTime | Excluded |
+| DeprecatedVersion | String | Original |
+| Description | Label | [Label](#label) |
+| DisplayName | Label | [Label](#label) |
+| EntityLogicalName | String | Original |
+| ExternalName | String | Original |
+| HasChanged | Boolean | Original |
+| InheritsFrom | String | Original |
+| IntroducedVersion | String | Excluded |
+| IsAuditEnabled | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsCustomAttribute | Boolean | Original |
+| IsCustomizable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsDataSourceSecret | Boolean | Original |
+| IsFilterable |  | Original |
+| IsGlobalFilterEnabled | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsLogical | Boolean | Original |
+| IsManaged | Boolean | Excluded |
+| IsPrimaryId | Boolean | Original |
+| IsPrimaryName | Boolean | Original |
+| IsRenameable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsRequiredForForm | Boolean | Original |
+| IsRetrievable | Boolean | Excluded |
+| IsSearchable | Boolean | Excluded |
+| IsSecured | Boolean | Original |
+| IsSortableEnabled | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsValidForAdvancedFind | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsValidForCreate | Boolean | Original |
+| IsValidForForm | Boolean | Original |
+| IsValidForGrid | Boolean | Original |
+| IsValidForRead | Boolean | Original |
+| IsValidForUpdate | Boolean | Original |
+| IsValidODataAttribute | Boolean | Original |
+| LinkedAttributeId | Guid | Original |
+| LogicalName | String | Original |
+| MetadataId | Guid | Excluded |
+| ModifiedOn | DateTime | Excluded |
+| RequiredLevel | AttributeRequiredLevelManagedProperty | Original |
+| SchemaName | String | Original |
+| SourceType | Integer | Original |
+
+## BigIntAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| MaxValue | Integer | Original |
+| MinValue | Integer | Original |
+
+
 
 # Data Types
 
