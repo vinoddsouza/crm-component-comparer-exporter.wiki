@@ -145,6 +145,7 @@
 | Property | Data Type | Output |
 | - | - | - |
 | AssociatedMenuConfiguration | AssociatedMenuConfiguration | [AssociatedMenuConfiguration](#associatedmenuconfiguration) |
+| CascadeConfiguration | CascadeConfiguration | [CascadeConfiguration](#cascadeconfiguration) |
 | EntityKey | String | Original |
 | HasChanged | Boolean | Original |
 | IntroducedVersion |  | Excluded |
@@ -231,3 +232,13 @@
 | QueryApi | String | Original |
 | ViewId | Guid | Original |
 
+## CascadeConfiguration
+| Property | Data Type | Output |
+| - | - | - |
+| Assign | Enum | Original |
+| Delete | Enum | Original |
+| Merge | Enum | Original |
+| Reparent | Enum | Original |
+| Share | Enum | Original |
+| Unshare | Enum | Original |
+| RollupView | Enum | Original |
