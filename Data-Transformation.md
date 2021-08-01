@@ -132,6 +132,64 @@
 | ParentValues | Integer Array | Original |
 | Value | Integer | Original |
 
+## BooleanOptionSet
+
+| Property | Data Type | Output |
+| - | - | - |
+| TrueOption | Option | [Option](#option) |
+| FalseOption | Option | [Option](#option) |
+
+
+## OneToManyRelationship
+
+| Property | Data Type | Output |
+| - | - | - |
+| AssociatedMenuConfiguration | AssociatedMenuConfiguration | [AssociatedMenuConfiguration](#associatedmenuconfiguration) |
+| EntityKey | String | Original |
+| HasChanged | Boolean | Original |
+| IntroducedVersion |  | Excluded |
+| IsCustomizable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsCustomRelationship | Boolean | Original |
+| IsHierarchical | Boolean | Original |
+| IsManaged |  | Excluded |
+| IsValidForAdvancedFind | Boolean | Original |
+| MetadataId | Guid | Excluded |
+| ReferencedAttribute | String | Original |
+| ReferencedEntity | String | Original |
+| ReferencedEntityNavigationPropertyName | String | Original |
+| ReferencingEntityNavigationPropertyName | String | Original |
+| ReferencingAttribute | String | Original |
+| ReferencingEntity | String | Original |
+| RelationshipAttributes | RelationshipAttribute Collection | Original |
+| RelationshipBehavior | Integer | Original |
+| RelationshipType | Enum | Original |
+| SchemaName | String | Original |
+| SecurityTypes | Enum | Original |
+
+## OneToManyRelationship
+
+| Property | Data Type | Output |
+| - | - | - |
+| Entity1AssociatedMenuConfiguration | AssociatedMenuConfiguration | [AssociatedMenuConfiguration](#associatedmenuconfiguration) |
+| Entity1IntersectAttribute | String | Original |
+| Entity1LogicalName | String | Original |
+| Entity1NavigationPropertyName | String | Original |
+| Entity2AssociatedMenuConfiguration | AssociatedMenuConfiguration | [AssociatedMenuConfiguration](#associatedmenuconfiguration) |
+| Entity2IntersectAttribute | String | Original |
+| Entity2LogicalName | String | Original |
+| Entity2NavigationPropertyName | String | Original |
+| HasChanged | Boolean | Original |
+| IntersectEntityName | String | Original |
+| IntroducedVersion | String | Excluded |
+| IsCustomizable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsCustomRelationship | Boolean | Original |
+| IsManaged | Boolean | Excluded |
+| IsValidForAdvancedFind | Boolean | Original |
+| MetadataId | Guid | Excluded |
+| RelationshipType | Enum | Original |
+| SchemaName | String | Original |
+| SecurityTypes | Enum | Original |
+
 
 # Data Types
 
@@ -158,3 +216,18 @@
 | Label | String | Original |
 | LanguageCode | Integer | Original |
 | MetadataId | Guid | Excluded |
+
+## AssociatedMenuConfiguration
+| Property | Data Type | Output |
+| - | - | - |
+| AvailableOffline | Boolean | Original |
+| Behavior | AssociatedMenuBehavior | Original |
+| Group | AssociatedMenuGroup | Original |
+| Icon | String | Original |
+| IsCustomizable | Boolean | Original |
+| Label | Label | [Label](#label) |
+| MenuId | String | Original |
+| Order | Integer | Original |
+| QueryApi | String | Original |
+| ViewId | Guid | Original |
+
