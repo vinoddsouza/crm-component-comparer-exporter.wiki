@@ -101,7 +101,7 @@
 
 ## OptionSet
 
-| Property | Data Type | Transformation Mode |
+| Property | Data Type | Output |
 | - | - | - |
 | Description | Label | [Label](#label) |
 | DisplayName | Label | [Label](#label) |
@@ -120,7 +120,7 @@
 
 ## Option
 
-| Property | Data Type | Transformation Mode |
+| Property | Data Type | Output |
 | - | - | - |
 | Color | String | Original |
 | Description | Label | [Label](#label) |
