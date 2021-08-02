@@ -409,6 +409,32 @@ Extends from [EnumAttribute](#enumattribute)
 | SourceTypeMask | Integer | Original |
 | YomiOf | String | Original |
 
+## SystemForm
+
+| Property | Data Type | Output |
+| - | - | - |
+| CanBeDeleted | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| ComponentState | OptionSetValue | Original |
+| Description | String | Original |
+| FormActivationState | OptionSetValue | Original |
+| FormIdUnique | Guid | Excluded |
+| FormPresentation | OptionSetValue | Original |
+| Id | Guid | Original |
+| IntroducedVersion | String | Excluded |
+| IsDesktOpenabled | Boolean | Original |
+| IsAirMerged | Boolean | Original |
+| IsCustomizable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+| IsDefault | Boolean | Original |
+| IsManaged | Boolean | Excluded |
+| IsTabletEnabled | Boolean | Original |
+| Name | String | Original |
+| ObjectTypeCode | String | Original |
+| Organizationid | EntityReference | Excluded |
+| PublishedOn | DateTime | Excluded |
+| SolutionId | Guid | Excluded |
+| Type | OptionSetValue | Original |
+| UniqueName | String | Original |
+
 
 # Data Types
 
