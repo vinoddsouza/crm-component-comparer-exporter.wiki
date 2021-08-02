@@ -106,15 +106,13 @@
 | Description | Label | [Label](#label) |
 | DisplayName | Label | [Label](#label) |
 | ExternalTypeName | String | Original |
-| IntroducedVersion | String | Original |
+| IntroducedVersion | String | Excluded |
 | IsCustomOptionSet | Boolean | Original |
 | IsGlobal | Boolean | Original |
-| IsManaged | Boolean | Original |
+| IsManaged | Boolean | Excluded |
 | IsCustomizable | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
 | Name | String | Original |
 | OptionSetType | Enum | Original |
-| IntroducedVersionSpecified | Boolean | Excluded |
-| IsManagedSpecified | Boolean | Excluded |
 | Options | Option Collection | [Option](#option) |
 | ParentOptionSetName | String | Original |
 
