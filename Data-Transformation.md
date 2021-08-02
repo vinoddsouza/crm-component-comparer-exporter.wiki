@@ -253,6 +253,161 @@ Extends from [Attribute](#attribute)
 | MaxValue | Integer | Original |
 | MinValue | Integer | Original |
 
+## BooleanAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| DefaultValue | Boolean | Original |
+| FormulaDefinition | String | Original |
+| SourceTypeMask | Integer | Original |
+| OptionSet | BooleanOptionSet  | [BooleanOptionSet](#booleanoptionset) |
+
+## DateTimeAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| Format | Enum | Original |
+| ImeMode | Enum | Original |
+| SourceTypeMask | Integer | Original |
+| FormulaDefinition | String | Original |
+| DateTimeBehavior | DateTimeBehavior | Original |
+| CanChangeDateTimeBehavior | BooleanManagedProperty | [BooleanManagedProperty](#booleanmanagedproperty) |
+
+## DecimalAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| MaxValue | Integer | Original |
+| MinValue | Integer | Original |
+| Precision | Integer | Original |
+| ImeMode | Enum | Original |
+| FormulaDefinition | String | Original |
+| SourceTypeMask | Integer | Original |
+
+## DoubleAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| ImeMode | Enum | Original |
+| MaxValue | Integer | Original |
+| MinValue | Integer | Original |
+| Precision | Integer | Original |
+
+# EntityNameAttribute
+
+Extends from [EnumAttribute](#enumattribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| IsEntityReferenceStored | Boolean | Original |
+
+# EnumAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| DefaultFormValue | Integer | Orignal |
+| OptionSet | OptionSet |  source.OptionSet?.GetMetadataObject(includeAllProperty);
+
+> `Options`, `ParentOptionSetName`, `Description`, `DisplayName`, `IsCustomOptionSet`, `IsCustomizable`, `ExternalTypeName`, `OptionSetType`, `HasChanged` properties in OptionSet excluded if OptionSet is global.
+
+## FileAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| MaxSizeInKB | Integer | Original |
+
+## ImageAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| IsPrimaryImage | Boolean | Original |
+| MaxHeight | Integer | Original |
+| MaxWidth | Integer | Original |
+| MaxSizeInKB | Integer | Original |
+| CanStoreFullImage | Boolean | Original |
+
+## LookupAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| Targets | String Collection | Original |
+| Format | Enum | Original |
+
+## ManagedPropertyAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| ManagedPropertyLogicalName | String | Original |
+| ParentComponentType | Integer | Original |
+| ParentAttributeName | String | Original |
+| ValueAttributeTypeCode | Enum | Original |
+
+## MoneyAttribute
+
+Extends from [Attribute](#attribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| ImeMode | Enum | Original |
+| MaxValue | Decimal | Original |
+| MinValue | Decimal | Original |
+| Precision | Integer | Original |
+| PrecisionSource | Integer | Original |
+| CalculationOf | String | Original |
+| FormulaDefinition | String | Original |
+| SourceTypeMask | Integer | Original |
+| IsBaseCurrency | Boolean | Original |
+
+## MultiSelectPicklistAttribute
+
+Extends from [EnumAttribute](#enumattribute)
+
+| Property | Data Type | Output |
+| - | - | - |
+| FormulaDefinition | String | Original |
+| SourceTypeMask | Integer | Original |
+| ParentPicklistLogicalName | String | Original |
+| ChildPicklistLogicalNames | String Collection | Original |
+
+## StateAttribute
+
+Extends from [EnumAttribute](#enumattribute)
+
+## StatusAttribute
+
+Extends from [EnumAttribute](#enumattribute)
+
+## StringAttribute
+
+| Property | Data Type | Output |
+| - | - | - |
+| DatabaseLength | Integer | Original |
+| Format | Enum | Original |
+| FormatName | StringFormatName | Original |
+| FormulaDefinition | String | Original |
+| ImeMode | Enum | Original |
+| IsLocalizable | Boolean | Original |
+| MaxLength | Integer | Original |
+| SourceTypeMask | Integer | Original |
+| YomiOf | String | Original |
 
 
 # Data Types
