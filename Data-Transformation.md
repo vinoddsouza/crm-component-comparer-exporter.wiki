@@ -484,3 +484,82 @@ Extends from [EnumAttribute](#enumattribute)
 | Share | Enum | Original |
 | Unshare | Enum | Original |
 | RollupView | Enum | Original |
+
+
+## General property excluded
+
+- IntroducedVersion
+- IsManaged
+- ObjectTypeCode
+- MetadataId
+- CreatedOn
+- CreatedBy
+- ModifiedOn
+- ModifiedBy
+- Organizationid
+- SolutionId
+- PublishedOn
+
+## Component specific property excluded
+
+- ColumnNumber (Attribute)
+- IsRetrievable
+- IsSearchable
+- FormIdUnique (SystemForm)
+- AppModuleIdUnique (AppModule)
+- Id
+- PublisherId
+- PrivilegeRowId (Privilege)
+- IsCustom (SavedQuery)
+- IsCustomizable
+- SavedQueryIdUnique
+- EventHandler (SdkMessageProcessingStep)
+- PluginTypeId
+- SdkMessageFilterId
+- SdkMessageProcessingStepIdUnique
+- BusinessUnitId (SecurityRole)
+- ParentRoleId
+- ParentRootRoleId
+- RoleIdUnique
+- Id (SiteMap)
+- SiteMapIdUnique
+- IsHidden (Webresource)
+- WebResourceidUnique
+- ActiveWorkflowId (Workflow)
+- EntityImageId
+- EntityImageTimestamp
+- EntityImageUrl
+- Id
+- OwnerId
+- OwningBusinessUnit
+- OwningUser
+- WorkflowIdUnique
+
+
+**RibbonXML**
+
+- Transformation for sorted element
+
+
+**ModelDrivenAppDescriptor**
+
+- Sorted element
+- Id of entity replaced with name
+- Id of sitemap replaced with name
+- SolutionId excluded
+- PublishedOn excluded
+- AppId excluded
+
+**ModelDrivenAppConfigXml**
+
+- Transformation for sorted element
+
+**SiteMapXml**
+
+- Transformation for sorted element
+
+**FormXml**
+
+- Id excluded from section, row and cell
+- Replace role id by role name in display condition
+
